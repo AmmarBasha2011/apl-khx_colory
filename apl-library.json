@@ -1,0 +1,20 @@
+{
+  "name": "khx_colory",
+  "package": "khx-colory",
+  "version": "1.0.0",
+  "title": "مكتبة khx_colory للغة APL",
+  "description": "مكتبة khx_colory للغة APL. كلمات عربية للغة APL تلف حزمة khx_colory.",
+  "entry": "khx_colory_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "khx-colory"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "khx_colory"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-khx_colory"
+}
