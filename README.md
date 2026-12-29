@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة khx_colory للغة APL
 
 مكتبة khx_colory للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `khx_colory`.
